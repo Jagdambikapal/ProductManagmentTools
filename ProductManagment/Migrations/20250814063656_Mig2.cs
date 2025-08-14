@@ -39,6 +39,8 @@ namespace ProductManagment.Migrations
                 });
         }
 
+
+
         /// <inheritdoc />
         protected override void Down(MigrationBuilder migrationBuilder)
         {
